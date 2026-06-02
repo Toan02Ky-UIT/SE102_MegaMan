@@ -1,0 +1,37 @@
+# Visual Studio / MSVC
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.ide
+
+# Build output
+bin/
+obj/
+x64/
+x86/
+Debug/
+Release/
+ipch/
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# C++ specific
+*.obj
+*.o
+*.pch
+*.idb
+*.ncb
+*.sdf
+*.tlog
+*.aps
+
+# OS junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+*.log

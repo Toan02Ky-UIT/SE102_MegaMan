@@ -1,0 +1,540 @@
+{"frames": {
+
+"mausoleum_ghost_c_0001.png":
+{
+	"frame": {"x":2,"y":356,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0002.png":
+{
+	"frame": {"x":248,"y":356,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0003.png":
+{
+	"frame": {"x":494,"y":356,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0004.png":
+{
+	"frame": {"x":740,"y":356,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0005.png":
+{
+	"frame": {"x":986,"y":356,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0006.png":
+{
+	"frame": {"x":1232,"y":356,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0007.png":
+{
+	"frame": {"x":1478,"y":356,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0008.png":
+{
+	"frame": {"x":1724,"y":356,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0009.png":
+{
+	"frame": {"x":2,"y":573,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0010.png":
+{
+	"frame": {"x":248,"y":573,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0011.png":
+{
+	"frame": {"x":494,"y":573,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0012.png":
+{
+	"frame": {"x":740,"y":573,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0013.png":
+{
+	"frame": {"x":986,"y":573,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0014.png":
+{
+	"frame": {"x":1232,"y":573,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0015.png":
+{
+	"frame": {"x":1478,"y":573,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0016.png":
+{
+	"frame": {"x":1724,"y":573,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0017.png":
+{
+	"frame": {"x":2,"y":790,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0018.png":
+{
+	"frame": {"x":248,"y":790,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0019.png":
+{
+	"frame": {"x":494,"y":790,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_c_0020.png":
+{
+	"frame": {"x":740,"y":790,"w":244,"h":215},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":215},
+	"sourceSize": {"w":244,"h":215}
+},
+"mausoleum_ghost_d_0001.png":
+{
+	"frame": {"x":986,"y":790,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0002.png":
+{
+	"frame": {"x":1232,"y":790,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0003.png":
+{
+	"frame": {"x":1478,"y":790,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0004.png":
+{
+	"frame": {"x":1724,"y":790,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0005.png":
+{
+	"frame": {"x":2,"y":1007,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0006.png":
+{
+	"frame": {"x":248,"y":1007,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0007.png":
+{
+	"frame": {"x":494,"y":1007,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0008.png":
+{
+	"frame": {"x":740,"y":1007,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0009.png":
+{
+	"frame": {"x":986,"y":1007,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0010.png":
+{
+	"frame": {"x":1232,"y":1007,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0011.png":
+{
+	"frame": {"x":1478,"y":1007,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0012.png":
+{
+	"frame": {"x":1724,"y":1007,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0013.png":
+{
+	"frame": {"x":2,"y":1185,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0014.png":
+{
+	"frame": {"x":248,"y":1185,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0015.png":
+{
+	"frame": {"x":494,"y":1185,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0016.png":
+{
+	"frame": {"x":740,"y":1185,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0017.png":
+{
+	"frame": {"x":986,"y":1185,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0018.png":
+{
+	"frame": {"x":1232,"y":1185,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0019.png":
+{
+	"frame": {"x":1478,"y":1185,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0020.png":
+{
+	"frame": {"x":1724,"y":1185,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0021.png":
+{
+	"frame": {"x":2,"y":1363,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0022.png":
+{
+	"frame": {"x":248,"y":1363,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0023.png":
+{
+	"frame": {"x":494,"y":1363,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_d_0024.png":
+{
+	"frame": {"x":740,"y":1363,"w":244,"h":176},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":244,"h":176},
+	"sourceSize": {"w":244,"h":176}
+},
+"mausoleum_ghost_e_0001.png":
+{
+	"frame": {"x":2,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0002.png":
+{
+	"frame": {"x":175,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0003.png":
+{
+	"frame": {"x":348,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0004.png":
+{
+	"frame": {"x":521,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0005.png":
+{
+	"frame": {"x":694,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0006.png":
+{
+	"frame": {"x":867,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0007.png":
+{
+	"frame": {"x":1040,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0008.png":
+{
+	"frame": {"x":1213,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0009.png":
+{
+	"frame": {"x":1386,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0010.png":
+{
+	"frame": {"x":1559,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0011.png":
+{
+	"frame": {"x":1732,"y":2,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0012.png":
+{
+	"frame": {"x":2,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0013.png":
+{
+	"frame": {"x":175,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0014.png":
+{
+	"frame": {"x":348,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0015.png":
+{
+	"frame": {"x":521,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0016.png":
+{
+	"frame": {"x":694,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0017.png":
+{
+	"frame": {"x":867,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0018.png":
+{
+	"frame": {"x":1040,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0019.png":
+{
+	"frame": {"x":1213,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0020.png":
+{
+	"frame": {"x":1386,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0021.png":
+{
+	"frame": {"x":1559,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+},
+"mausoleum_ghost_e_0022.png":
+{
+	"frame": {"x":1732,"y":179,"w":171,"h":175},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":171,"h":175},
+	"sourceSize": {"w":171,"h":175}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "boss_enemies_1.png",
+	"format": "RGBA8888",
+	"size": {"w":2048,"h":2048},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:922f192a21998313ec53587c7a6ff800:723493b1670e41389784511bb17ef188:097c4cf914ea839743a2dff435fe51dd$"
+}
+}
